@@ -20,7 +20,7 @@
 
 <br/><br/>
 
-<img src="./assets/diagnostics-2894d121.svg" width="100%" alt="System diagnostics" />
+<img src="./assets/diagnostics-0d895663.svg" width="100%" alt="System diagnostics" />
 
 <br/><br/>
 
