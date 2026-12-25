@@ -20,11 +20,11 @@
 
 <br/><br/>
 
-<img src="./assets/diagnostics-5c2402e0.svg" width="100%" alt="System diagnostics" />
+<img src="./assets/diagnostics-d385b844.svg" width="100%" alt="System diagnostics" />
 
 <br/><br/>
 
-<img src="./assets/activity-2a35bb02.svg" width="100%" alt="Neural activity + snake de commits" />
+<img src="./assets/activity-ce3e904d.svg" width="100%" alt="Neural activity + snake de commits" />
 
 <br/>
 
