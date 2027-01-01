@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-c0d09682.svg" width="100%" alt="Bruno Franzosi — Netrunner Operations" />
+<img src="./assets/banner-cdd52c6e.svg" width="100%" alt="Bruno Franzosi — Netrunner Operations" />
 
 <br/><br/>
 
@@ -20,11 +20,11 @@
 
 <br/><br/>
 
-<img src="./assets/diagnostics-78a1a2f7.svg" width="100%" alt="System diagnostics" />
+<img src="./assets/diagnostics-1b4cdcb5.svg" width="100%" alt="System diagnostics" />
 
 <br/><br/>
 
-<img src="./assets/activity-98a3139e.svg" width="100%" alt="Neural activity + snake de commits" />
+<img src="./assets/activity-6b5f8281.svg" width="100%" alt="Neural activity + snake de commits" />
 
 <br/>
 
